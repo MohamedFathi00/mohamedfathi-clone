@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="dark" data-theme="red" data-fx="low" data-hero-motion="on" data-intro-state="done" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Fathi | Web & Software Developer</title>
+    <meta name="description" content="Mohamed Fathi is a web and software developer from Alexandria, Egypt. He builds websites, web apps and automation systems, and runs NOVYRA: a stories platform, an AI/SEO tools suite and Windows apps.">
+    <meta name="author" content="Mohamed Fathi">
+    <meta name="theme-color" content="#e11d2e">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <link rel="canonical" href="./">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mohamed Fathi | Web & Software Developer">
+    <meta property="og:description" content="Websites, web apps and systems built by Mohamed Fathi. NOVYRA: stories, tools and Windows apps.">
+    <meta property="og:image" content="profile-400.webp">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mohamed Fathi | Web & Software Developer">
+    <meta name="twitter:description" content="Websites, web apps and systems built by Mohamed Fathi.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="profile-400.webp">
+    <link rel="stylesheet" fetchpriority="high" href="style.css?v=1">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mohamed Fathi",
+      "jobTitle": "Web & Software Developer",
+      "description": "Developer from Alexandria, Egypt. Builds websites, web apps and automation systems, and runs NOVYRA.",
+      "address": { "@type": "PostalAddress", "addressLocality": "Alexandria", "addressCountry": "EG" },
+      "knowsAbout": ["Web Development", "React", "TypeScript", "Node.js", "Electron", "SQL", "AI Automation", "UI Design"],
+      "sameAs": ["https://www.behance.net/-mohamedfathib", "https://github.com/MohamedFathi00", "https://mohamed-fathi-portfolio.pages.dev", "https://novyra-stories.pages.dev"]
+    }
+    </script>
+</head>
+<body>
+
+    <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
+
+    <canvas id="auroraBg" aria-hidden="true" style="display: none;"></canvas>
+    <canvas id="particles" aria-hidden="true" style="display: none;"></canvas>
+
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true" style="transform: scaleX(0);"></div>
+
+    <nav class="navbar" id="navbar" aria-label="Primary">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" aria-label="Mohamed Fathi home" data-i18n-aria="a11y.home"><img class="nav-brand-image" src="assets/logo-mark.webp" alt="" width="44" height="44" loading="eager" decoding="async"><span>MOHAMED&nbsp;<span class="accent">FATHI</span></span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" data-i18n="nav.about">About</a></li>
+                <li><a href="#websites" data-i18n="nav.devwork">Dev Work</a></li>
+                <li><a href="#motion" data-i18n="nav.motion">Motion</a></li>
+                <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="#graphic-design" data-i18n="nav.design">Design</a></li>
+                <li><a href="#social" data-i18n="nav.connect">Connect</a></li>
+                
+                
+            </ul>
+
+            <div class="nav-right">
+                <div class="theme-picker-wrap">
+                    <button class="theme-picker-btn" id="themePickerBtn" type="button" aria-label="Change accent color" data-i18n-aria="a11y.themes" title="Themes" aria-expanded="false" aria-controls="themePanel">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.563-2.512 5.563-5.563C22 6.012 17.5 2 12 2z"></path></svg>
+                    </button>
+                    <div class="theme-panel" id="themePanel" role="dialog" aria-label="Customize" aria-hidden="true">
+                        <div class="theme-panel-top">
+                            <span class="theme-panel-title">CUSTOMIZE</span>
+                            <button class="theme-panel-x" id="themePanelClose" type="button" aria-label="Close" data-i18n-aria="a11y.close">×</button>
+                        </div>
+
+                        <div class="tp-row">
+                            <span class="tp-lab" id="tpLangLabel" data-i18n="cz.language">Language</span>
+                            <div class="tp-seg" id="tpLang" role="group" aria-labelledby="tpLangLabel">
+                                <button type="button" data-lang="en" class="active" aria-pressed="true">English</button>
+                                <button type="button" data-lang="ar" aria-pressed="false">عربي</button>
+                            </div>
+                        </div>
+
+                        <div class="tp-row">
+                            <span class="tp-lab" data-i18n="cz.mode">Theme Mode</span>
+                            <div class="tp-seg" id="tpMode" role="group" aria-label="Theme mode">
+                                <button type="button" data-mode="dark" class="active" aria-pressed="true" data-i18n="cz.dark">Dark</button>
+                                <button type="button" data-mode="light" aria-pressed="false" data-i18n="cz.light">Light</button>
+                            </div>
+                        </div>
+
+                        <div class="tp-row">
+                            <span class="tp-lab" data-i18n="cz.accent">Accent</span>
+                            <div class="theme-swatches" id="themeSwatches">
+                                <button type="button" class="theme-sw active" data-accent="#e11d2e" data-glow="#ff4d6d" style="background:#e11d2e" aria-label="Red" title="Red"></button>
+                                <button type="button" class="theme-sw" data-accent="#ff3e6a" data-glow="#ff7ea0" style="background:#ff3e6a" aria-label="Rose" title="Rose"></button>
+                                <button type="button" class="theme-sw" data-accent="#ff7a00" data-glow="#ffae5c" style="background:#ff7a00" aria-label="Orange" title="Orange"></button>
+                                <button type="button" class="theme-sw" data-accent="#ffd400" data-glow="#ffe666" style="background:#ffd400" aria-label="Gold" title="Gold"></button>
+                                <button type="button" class="theme-sw" data-accent="#53fc18" data-glow="#8fff66" style="background:#53fc18" aria-label="Kick Green" title="Kick Green"></button>
+                                <button type="button" class="theme-sw" data-accent="#2bff88" data-glow="#7affb5" style="background:#2bff88" aria-label="Mint" title="Mint"></button>
+                                <button type="button" class="theme-sw" data-accent="#1ee0c4" data-glow="#6cf0de" style="background:#1ee0c4" aria-label="Teal" title="Teal"></button>
+                                <button type="button" class="theme-sw" data-accent="#00e0ff" data-glow="#66efff" style="background:#00e0ff" aria-label="Cyan" title="Cyan"></button>
+                                <button type="button" class="theme-sw" data-accent="#3b82f6" data-glow="#7dabff" style="background:#3b82f6" aria-label="Blue" title="Blue"></button>
+                                <button type="button" class="theme-sw" data-accent="#8b5cf6" data-glow="#b79dff" style="background:#8b5cf6" aria-label="Purple" title="Purple"></button>
+                                <button type="button" class="theme-sw" data-accent="#a855f7" data-glow="#c89bff" style="background:#a855f7" aria-label="Violet" title="Violet"></button>
+                                <button type="button" class="theme-sw" data-accent="#ec4899" data-glow="#ff7ec0" style="background:#ec4899" aria-label="Pink" title="Pink"></button>
+                            </div>
+                        </div>
+
+                        <div class="tp-row">
+                            <span class="tp-lab" data-i18n="cz.fx">FX Level</span>
+                            <div class="tp-seg" id="tpFx" role="group" aria-label="Effects level">
+                                <button type="button" data-fx="low" aria-pressed="true" data-i18n="cz.low" class="active">Low</button>
+                                <button type="button" data-fx="mid" class="" aria-pressed="false" data-i18n="cz.mid">Mid</button>
+                                <button type="button" data-fx="high" aria-pressed="false" data-i18n="cz.high">High</button>
+                            </div>
+                        </div>
+
+                        <div class="tp-row">
+                            <span class="tp-lab" data-i18n="cz.sfx">Hover SFX</span>
+                            <div class="tp-seg" id="tpSfx" role="group" aria-label="Hover sound">
+                                <button type="button" data-sfx="on" aria-pressed="false" data-i18n="cz.on">On</button>
+                                <button type="button" data-sfx="off" class="active" aria-pressed="true" data-i18n="cz.off">Off</button>
+                            </div>
+                        </div>
+
+                        <button class="tp-reset" id="tpReset" type="button" data-i18n="cz.reset">Reset to default</button>
+                    </div>
+                </div>
+                <button class="nav-menu-btn" id="navMenuBtn" type="button" aria-label="Toggle menu" data-i18n-aria="a11y.menu" aria-controls="navLinks" aria-expanded="false">
+                    <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+    <section class="hero hero-forge" id="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-aura" aria-hidden="true"></div>
+        <div class="hero-rays" aria-hidden="true"></div>
+        <div class="forge-layout">
+            <div class="forge-copy">
+                <div class="forge-introduction"><picture><source type="image/webp" srcset="profile-280.webp 280w, profile-400.webp 400w" sizes="82px"><img src="profile.jpg" alt="Mohamed Fathi" width="82" height="82" loading="lazy" decoding="async"></picture><p class="forge-eyebrow"><span data-forge="hello">HEY, I'M</span><span data-forge="eyebrow">Developer &amp; creator, based in Alexandria.</span></p></div>
+                <h1 class="forge-name" id="heroNameText" data-name="MohamedFathi" aria-label="Mohamed Fathi" dir="ltr"><span class="name-first"><span class="hero-char" style="--ch-delay:0ms">M</span><span class="hero-char" style="--ch-delay:40ms">o</span><span class="hero-char" style="--ch-delay:80ms">h</span><span class="hero-char" style="--ch-delay:120ms">a</span><span class="hero-char" style="--ch-delay:160ms">m</span><span class="hero-char" style="--ch-delay:200ms">e</span><span class="hero-char" style="--ch-delay:240ms">d</span></span><span class="name-last"><span class="hero-char hero-char-accent" style="--ch-delay:280ms">F</span><span class="hero-char hero-char-accent" style="--ch-delay:320ms">a</span><span class="hero-char hero-char-accent" style="--ch-delay:360ms">t</span><span class="hero-char hero-char-accent" style="--ch-delay:400ms">h</span><span class="hero-char hero-char-accent" style="--ch-delay:440ms">i</span></span></h1>
+                <p class="forge-role"><span class="forge-role-display" aria-hidden="true"><span id="heroRoleText">Web &amp; app developer.</span><i class="forge-role-caret"></i></span><span class="sr-only" data-forge="roleSummary">Web and app developer, AI and automation builder, content creator.</span></p>
+                <p class="forge-description" data-forge="description">I design and build websites, web apps and the systems behind them: from the first line to the final detail.</p>
+                <div class="forge-actions">
+                    <a href="#websites" class="btn btn-primary"><span data-i18n="hero.viewwork">View My Work</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg></a>
+                    <button type="button" class="btn btn-outline" data-launcher-open="" data-forge="start">Start a project</button>
+                </div>
+                <p class="forge-location" data-forge="location">Alexandria, Egypt · Working worldwide</p>
+            </div>
+            <div class="forge-scene cinematic-scene" id="heroForgeScene" role="group" aria-label="A short film showing a project chosen, built, tested and delivered." data-film-state="playing" style="--film-progress: 0.281025;">
+                <div class="film-heading"><strong>MOHAMED FATHI <span>/ IN THE MAKING</span></strong><span dir="ltr">24 SEC / STUDIO FILM</span></div>
+                <div class="film-viewport">
+                    <img src="hero/assets/factory-poster.webp" srcset="hero/assets/factory-poster-720.webp 720w, hero/assets/factory-poster.webp 1280w" sizes="(max-width: 1000px) calc(100vw - 80px), 680px" width="1280" height="800" alt="A dark studio where a website is assembled in six stages" loading="lazy" decoding="async">
+                    <video id="heroFactoryVideo" muted="" playsinline="" preload="none" data-src="hero/assets/factory-desktop.mp4?v=20260910-range" data-mobile-src="hero/assets/factory-mobile.mp4?v=20260910-range" aria-label="Selection, build, testing and delivery" src="hero/assets/factory-desktop.mp4?v=20260910-range"></video>
+                    <button type="button" data-film-play="" hidden="">Watch the build</button>
+                </div>
+                <ol class="film-chapters" aria-label="Film chapters">
+                    <li data-done="true" style="--step-progress: 1;"><button type="button" data-film-chapter="0" aria-label="Go to: Choose"><b aria-hidden="true"><img src="hero/assets/stage-1.webp" width="192" height="192" alt="" loading="lazy" decoding="async"></b><span>Choose</span></button></li>
+                    <li data-done="false" style="--step-progress: 0.766573816155989;"><button type="button" data-film-chapter="3.167" aria-label="Go to: Transfer" aria-current="step"><b aria-hidden="true"><img src="hero/assets/stage-2.webp" width="192" height="192" alt="" loading="lazy" decoding="async"></b><span>Transfer</span></button></li>
+                    <li data-done="false" style="--step-progress: 0;"><button type="button" data-film-chapter="7.834" aria-label="Go to: Build"><b aria-hidden="true"><img src="hero/assets/stage-3.webp" width="192" height="192" alt="" loading="lazy" decoding="async"></b><span>Build</span></button></li>
+                    <li data-done="false" style="--step-progress: 0;"><button type="button" data-film-chapter="14.334" aria-label="Go to: Test"><b aria-hidden="true"><img src="hero/assets/stage-4.webp" width="192" height="192" alt="" loading="lazy" decoding="async"></b><span>Test</span></button></li>
+                    <li data-done="false" style="--step-progress: 0;"><button type="button" data-film-chapter="16.334" aria-label="Go to: Prepare"><b aria-hidden="true"><img src="hero/assets/stage-5.webp" width="192" height="192" alt="" loading="lazy" decoding="async"></b><span>Prepare</span></button></li>
+                    <li data-done="false" style="--step-progress: 0;"><button type="button" data-film-chapter="20.5" aria-label="Go to: Deliver"><b aria-hidden="true"><img src="hero/assets/stage-6.webp" width="192" height="192" alt="" loading="lazy" decoding="async"></b><span>Deliver</span></button></li>
+                </ol>
+                <span data-film-status="" class="sr-only">A visual story of how a project gets built</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-reveal" id="about">
+        <div class="container">
+            <h2 class="section-title rv" data-i18n-html="about.title"><span class="rv-word" style="--wi: 0;">About</span> <span class="rv-word" style="--wi: 1;"><em>Me</em></span></h2>
+            <div class="about-grid fade-in" data-animating="false">
+                <div class="about-terminal-bar"><span class="about-terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="about-terminal-path" dir="ltr">mohamed@studio <span>~/about-me</span></span><span class="about-terminal-tag" data-forge="terminalTag">PERSONAL README</span></div>
+                <div class="about-atmosphere" aria-hidden="true"></div>
+                <div class="about-left">
+                    <div class="about-identity">
+                        <picture><source type="image/webp" srcset="profile-280.webp 280w, profile-400.webp 400w" sizes="(max-width:767px) 108px, 220px"><img src="profile.jpg" alt="Mohamed Fathi" width="400" height="400" loading="lazy" decoding="async"></picture>
+                        <div><strong>Mohamed Fathi</strong><span data-forge="identityRole">Developer · Creator · Builder</span><p class="about-profile-location" data-forge="profileLocation">Alexandria, Egypt</p></div>
+                    </div>
+                    <div class="about-text glass-card">
+                        <div class="about-command" aria-hidden="true" dir="ltr"><span>❯</span> cat about-me.md <i></i></div>
+                        <div class="decorative-quote">“</div>
+                        <p class="about-lead" data-i18n-html="about.lead"><span class="about-role" style="--role-order: 0;">Creator</span><span class="about-role" style="--role-order: 1;">Builder</span><span class="about-role" style="--role-order: 2;">Developer</span></p>
+                        <p data-i18n="about.p1">I'm Mohamed Fathi, a developer from Alexandria. I build websites, web apps and the systems behind them, and I run NOVYRA: a stories platform, an AI and SEO tools suite, and Windows apps that ship with installers.</p>
+                        <p data-i18n="about.p2">I like the unglamorous part: making it actually work. Real data, real flows, real performance, and a design that holds up when someone opens it on a phone.</p>
+                        <div class="about-build-line" aria-hidden="true"><span class="about-build-prompt">❯</span><span id="aboutBuildText">Building websites &amp; apps.</span><i></i></div>
+                    </div>
+                    <div class="about-do-grid">
+                        <p class="about-terminal-label" data-forge="disciplines">MY TOOLKIT / BUILT AROUND YOUR IDEA</p>
+                        <div class="about-do glass-card">
+                            <span class="about-do-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2"></rect></svg></span>
+                            <div class="about-do-text"><h3 data-i18n="do.stream.t">Content &amp; Media</h3><p data-i18n="do.stream.d">Video, reels and music</p></div>
+                        </div>
+                        <div class="about-do glass-card">
+                            <span class="about-do-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></span>
+                            <div class="about-do-text"><h3 data-i18n="do.dev.t">Web &amp; App Development</h3><p data-i18n="do.dev.d">React, TypeScript, Node.js</p></div>
+                        </div>
+                        <div class="about-do glass-card">
+                            <span class="about-do-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.07.07 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10 10 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01q.181.149.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.06.06 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418m7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418"></path></svg></span>
+                            <div class="about-do-text"><h3 data-i18n="do.bots.t">Platforms &amp; Systems</h3><p data-i18n="do.bots.d">Auth, panels, real data</p></div>
+                        </div>
+                        <div class="about-do glass-card">
+                            <span class="about-do-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg></span>
+                            <div class="about-do-text"><h3 data-i18n="do.ai.t">AI &amp; Automation</h3><p data-i18n="do.ai.d">Assistants, tools, workflows</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right">
+                    <div class="about-stats">
+                        <div class="stat-card glass-card">
+                            <span class="stat-number" data-target="10">10</span><span class="stat-plus">+</span>
+                            <span class="stat-label" data-i18n="stat.years">Products shipped</span>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <span class="stat-number" data-target="3">3</span><span class="stat-plus"></span>
+                            <span class="stat-label" data-i18n="stat.projects">Desktop &amp; mobile apps</span>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <span class="stat-number" data-target="2">2</span><span class="stat-plus"></span>
+                            <span class="stat-label" data-i18n="stat.websites">Languages</span>
+                        </div>
+                        
+                        
+                    </div>
+                    <div class="available-pill">
+                        <span class="pulse-dot"></span>
+                        <span data-i18n="hero.available">Available for Freelance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="cinema-section" id="websites" aria-label="My Development Work">
+        <div class="websites-overview">
+            <div class="container cinema-intro">
+                <div class="cinema-intro-copy">
+                    <h2 class="section-title rv" style="text-align:left" data-i18n-html="dev.title"><span class="rv-word" style="--wi: 0;">My</span> <span class="rv-word" style="--wi: 1;"><em>Dev Work</em></span></h2>
+                    <p class="section-subtitle fade-in" style="text-align:left;margin:0;max-width:600px;" data-i18n="dev.sub">Platforms, sites and software I built and keep running. Open any card for the build details and the live link.</p>
+                </div>
+                <div class="work-view-switch fade-in" id="workViewControls" role="group" aria-label="Project view" data-i18n-aria="dev.view.aria">
+                    <button type="button" data-work-view="featured" aria-pressed="false">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.4 4.86 5.36.78-3.88 3.78.92 5.34L12 15.24 7.2 17.76l.92-5.34-3.88-3.78 5.36-.78L12 3Z"></path></svg>
+                        <span data-i18n="dev.view.featured">Featured</span><b>8</b>
+                    </button>
+                    <button class="active" type="button" data-work-view="all" aria-pressed="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+                        <span data-i18n="dev.view.all">All Work</span><b>10</b>
+                    </button>
+                    <span class="sr-only" id="workViewStatus" aria-live="polite">Showing 10 projects</span>
+                </div>
+            </div>
+            <aside class="container project-shortlist" id="projectShortlistBar" aria-labelledby="projectShortlistTitle" hidden="">
+                <span class="project-shortlist-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z"></path></svg></span>
+                <div class="project-shortlist-copy">
+                    <small data-i18n="shortlist.kicker">PROJECT SHORTLIST</small>
+                    <strong id="projectShortlistTitle"><b id="projectShortlistCount">0</b> <span data-i18n="shortlist.selected">references selected</span></strong>
+                    <span data-i18n="shortlist.help">Choose up to three projects to shape your brief.</span>
+                </div>
+                <div class="project-shortlist-chips" id="projectShortlistChips"></div>
+                <div class="project-shortlist-actions">
+                    <button class="btn btn-outline" id="projectShortlistClear" type="button" data-i18n="shortlist.clear">Clear</button>
+                    <button class="btn btn-primary" id="projectShortlistStart" type="button"><span data-i18n="shortlist.start">Use in my brief</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+                </div>
+                <span class="sr-only" id="projectShortlistStatus" aria-live="polite">0 of 3 projects selected</span>
+            </aside>
+        </div>
+        <div class="websites-cinema-stage" style="height: 7403.8px;">
+            <div class="cinema-inner">
+            <div class="cinema-row websites-grid" id="websitesGrid" data-view="all">
+                <div class="website-card glass-card" data-featured="true" data-project-type="Platform / web app" data-mobile-preview="shots/novyra-stories-mobile.webp" aria-hidden="false" tabindex="0" aria-haspopup="dialog" aria-label="CLICK FOR DETAILS: NOVYRA Stories">
+                    <div class="browser-frame">
+                        <div class="browser-bar">
+                            <div class="browser-dots"><span></span><span></span><span></span></div>
+                            <div class="browser-url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>novyra-stories.pages.dev</div>
+                        </div>
+                        <div class="browser-viewport">
+                            <span class="luxury-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"></path></svg><span>STORIES PLATFORM</span></span>
+                            <span class="website-new-badge"><i aria-hidden="true"></i><span data-i18n="dev.card.new">NEW</span></span>
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/novyra-stories.webp" alt="NOVYRA Stories: Arabic and English platform for novels and short stories" width="1000" height="562" loading="lazy" decoding="async"><noscript><img src="shots/novyra-stories.webp" alt="NOVYRA Stories: Arabic and English platform for novels and short stories" width="1000" height="562" loading="lazy" decoding="async"></noscript>
+                            <div class="site-placeholder" style="display:none;"><div class="placeholder-content"><h4 class="placeholder-title">NOVYRA Stories</h4><p class="placeholder-subtitle">STORIES PLATFORM</p></div></div>
+                        </div>
+                        <div class="website-overlay">
+                            <span class="overlay-title">NOVYRA Stories</span>
+                            <a href="https://novyra-stories.pages.dev" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="project.detail.visit">Open project</a>
+                        </div>
+                    </div>
+                <span class="website-detail-hint">CLICK FOR DETAILS</span></div>
+
+                <div class="website-card glass-card" data-featured="true" data-project-type="SaaS platform" data-mobile-preview="shots/novyra-rank-mobile.webp" aria-hidden="false" tabindex="0" aria-haspopup="dialog" aria-label="CLICK FOR DETAILS: NOVYRA Rank">
+                    <div class="browser-frame">
+                        <div class="browser-bar">
+                            <div class="browser-dots"><span></span><span></span><span></span></div>
+                            <div class="browser-url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>github · novyra-rank</div>
+                        </div>
+                        <div class="browser-viewport">
+                            <span class="luxury-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"></path></svg><span>AI & SEO TOOLS</span></span>
+                            <span class="website-new-badge"><i aria-hidden="true"></i><span data-i18n="dev.card.new">NEW</span></span>
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/novyra-rank.webp" alt="NOVYRA Rank: AI, SEO and content tools platform" width="1000" height="562" loading="lazy" decoding="async"><noscript><img src="shots/novyra-rank.webp" alt="NOVYRA Rank: AI, SEO and content tools platform" width="1000" height="562" loading="lazy" decoding="async"></noscript>
+                            <div class="site-placeholder" style="display:none;"><div class="placeholder-content"><h4 class="placeholder-title">NOVYRA Rank</h4><p class="placeholder-subtitle">AI & SEO TOOLS</p></div></div>
+                        </div>
+                        <div class="website-overlay">
+                            <span class="overlay-title">NOVYRA Rank</span>
+                            <a href="https://github.com/MohamedFathi00/novyra-rank" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="project.detail.visit">Open project</a>
+                        </div>
+                    </div>
+                <span class="website-detail-hint">CLICK FOR DETAILS</span></div>
+
+                <div class="website-card glass-card" data-featured="true" data-project-type="Personal website" data-mobile-preview="shots/portfolio-mobile.webp" aria-hidden="false" tabindex="0" aria-haspopup="dialog" aria-label="CLICK FOR DETAILS: Portfolio Site">
+                    <div class="browser-frame">
+                        <div class="browser-bar">
+                            <div class="browser-dots"><span></span><span></span><span></span></div>
+                            <div class="browser-url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>mohamed-fathi-portfolio.pages.dev</div>
+                        </div>
+                        <div class="browser-viewport">
+                            <span class="luxury-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"></path></svg><span>PERSONAL SITE</span></span>
+                            <span class="website-new-badge"><i aria-hidden="true"></i><span data-i18n="dev.card.new">NEW</span></span>
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/portfolio.webp" alt="Mohamed Fathi personal portfolio website" width="1000" height="562" loading="lazy" decoding="async"><noscript><img src="shots/portfolio.webp" alt="Mohamed Fathi personal portfolio website" width="1000" height="562" loading="lazy" decoding="async"></noscript>
+                            <div class="site-placeholder" style="display:none;"><div class="placeholder-content"><h4 class="placeholder-title">Portfolio Site</h4><p class="placeholder-subtitle">PERSONAL SITE</p></div></div>
+                        </div>
+                        <div class="website-overlay">
+                            <span class="overlay-title">Portfolio Site</span>
+                            <a href="https://mohamed-fathi-portfolio.pages.dev" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="project.detail.visit">Open project</a>
+                        </div>
+                    </div>
+                <span class="website-detail-hint">CLICK FOR DETAILS</span></div>
+
+                <div class="website-card glass-card" data-featured="true" data-project-type="Links page" data-mobile-preview="shots/novyra-hub-mobile.webp" aria-hidden="false" tabindex="0" aria-haspopup="dialog" aria-label="CLICK FOR DETAILS: NOVYRA Hub">
+                    <div class="browser-frame">
+                        <div class="browser-bar">
+                            <div class="browser-dots"><span></span><span></span><span></span></div>
+                            <div class="browser-url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>mohamed-fathi-hub.vercel.app</div>
+                        </div>
+                        <div class="browser-viewport">
+                            <span class="luxury-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"></path></svg><span>LINKS HUB</span></span>
+                            <span class="website-new-badge"><i aria-hidden="true"></i><span data-i18n="dev.card.new">NEW</span></span>
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/novyra-hub.webp" alt="NOVYRA Hub: a single links page for every channel" width="1000" height="562" loading="lazy" decoding="async"><noscript><img src="shots/novyra-hub.webp" alt="NOVYRA Hub: a single links page for every channel" width="1000" height="562" loading="lazy" decoding="async"></noscript>
+                            <div class="site-placeholder" style="display:none;"><div class="placeholder-content"><h4 class="placeholder-title">NOVYRA Hub</h4><p class="placeholder-subtitle">LINKS HUB</p></div></div>
+                        </div>
+                        <div class="website-overlay">
+                            <span class="overlay-title">NOVYRA Hub</span>
+                            <a href="https://mohamed-fathi-hub-7cnj.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="project.detail.visit">Open project</a>
+                        </div>
+                    </div>
+                <span class="website-detail-hint">CLICK FOR DETAILS</span></div>
+
+                <div class="website-card glass-card" data-featured="true" data-project-type="Blog / editorial" data-mobile-preview="shots/bain-el-sotour-mobile.webp" aria-hidden="false" tabindex="0" aria-haspopup="dialog" aria-label="CLICK FOR DETAILS: Bain El Sotour">
+                    <div class="browser-frame">
+                        <div class="browser-bar">
+                            <div class="browser-dots"><span></span><span></span><span></span></div>
+                            <div class="browser-url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>bain-el-sotour.blogspot.com</div>
+                        </div>
+                        <div class="browser-viewport">
+                            <span class="luxury-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"></path></svg><span>EDITORIAL</span></span>
+                            <span class="website-new-badge"><i aria-hidden="true"></i><span data-i18n="dev.card.new">NEW</span></span>
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/bain-el-sotour.webp" alt="Bain El Sotour: Arabic technology blog" width="1000" height="562" loading="lazy" decoding="async"><noscript><img src="shots/bain-el-sotour.webp" alt="Bain El Sotour: Arabic technology blog" width="1000" height="562" loading="lazy" decoding="async"></noscript>
+                            <div class="site-placeholder" style="display:none;"><div class="placeholder-content"><h4 class="placeholder-title">Bain El Sotour</h4><p class="placeholder-subtitle">EDITORIAL</p></div></div>
+                        </div>
+                        <div class="website-overlay">
+                            <span class="overlay-title">Bain El Sotour</span>
+                            <a href="https://bain-el-sotour.blogspot.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="project.detail.visit">Open project</a>
+                        </div>
+                    </div>
+                <span class="website-detail-hint">CLICK FOR DETAILS</span></div>
+
+                <div class="website-card glass-card" data-featured="true" data-project-type="News platform" data-mobile-preview="shots/norai-news-mobile.webp" aria-hidden="false" tabindex="0" aria-haspopup="dialog" aria-label="CLICK FOR DETAILS: NORAI News">
+                    <div class="browser-frame">
+                        <div class="browser-bar">
+                            <div class="browser-dots"><span></span><span></span><span></span></div>
+                            <div class="browser-url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>norai news / private build</div>
+                        </div>
+                        <div class="browser-viewport">
+                            <span class="luxury-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"></path></svg><span>NEWS PLATFORM</span></span>
+                            <span class="website-new-badge"><i aria-hidden="true"></i><span data-i18n="dev.card.new">NEW</span></span>
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/norai-news.webp" alt="NORAI News: Arabic news platform with a live feed and admin dashboard" width="1000" height="562" loading="lazy" decoding="async"><noscript><img src="shots/norai-news.webp" alt="NORAI News: Arabic news platform with a live feed and admin dashboard" width="1000" height="562" loading="lazy" decoding="async"></noscript>
+                            <div class="site-placeholder" style="display:none;"><div class="placeholder-content"><h4 class="placeholder-title">NORAI News</h4><p class="placeholder-subtitle">NEWS PLATFORM</p></div></div>
+                        </div>
+                        <div class="website-overlay">
+                            <span class="overlay-title">NORAI News</span>
+                            
+                        </div>
+                    </div>
+                <span class="website-detail-hint">CLICK FOR DETAILS</span></div>
+
+                <div class="website-card glass-card" data-featured="true" data-project-type="Voice assistant web app" data-mobile-preview="shots/bakeeza-mobile.webp" aria-hidden="false" tabindex="0" aria-haspopup="dialog" aria-label="CLICK FOR DETAILS: Bakeeza">
+                    <div class="browser-frame">
+                        <div class="browser-bar">
+                            <div class="browser-dots"><span></span><span></span><span></span></div>
+                            <div class="browser-url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>bakeeza.workers.dev</div>
+                        </div>
+                        <div class="browser-viewport">
+                            <span class="luxury-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"></path></svg><span>AI ASSISTANT</span></span>
+                            <span class="website-new-badge"><i aria-hidden="true"></i><span data-i18n="dev.card.new">NEW</span></span>
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/bakeeza.webp" alt="Bakeeza: Arabic voice assistant web app" width="1000" height="562" loading="lazy" decoding="async"><noscript><img src="shots/bakeeza.webp" alt="Bakeeza: Arabic voice assistant web app" width="1000" height="562" loading="lazy" decoding="async"></noscript>
+                            <div class="site-placeholder" style="display:none;"><div class="placeholder-content"><h4 class="placeholder-title">Bakeeza</h4><p class="placeholder-subtitle">AI ASSISTANT</p></div></div>
+                        </div>
+                        <div class="website-overlay">
+                            <span class="overlay-title">Bakeeza</span>
+                            <a href="https://bakeeza.mohamedfathimohamedhassan.workers.dev" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="project.detail.visit">Open project</a>
+                        </div>
+                    </div>
+                <span class="website-detail-hint">CLICK FOR DETAILS</span></div>
+
+                <div class="website-card glass-card" data-featured="true" data-project-type="Desktop application" data-mobile-preview="shots/novyra-download-manager-mobile.webp" aria-hidden="false" tabindex="0" aria-haspopup="dialog" aria-label="CLICK FOR DETAILS: NOVYRA Download Manager">
+                    <div class="browser-frame">
+                        <div class="browser-bar">
+                            <div class="browser-dots"><span></span><span></span><span></span></div>
+                            <div class="browser-url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>github · download-manager</div>
+                        </div>
+                        <div class="browser-viewport">
+                            <span class="luxury-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"></path></svg><span>WINDOWS APP</span></span>
+                            <span class="website-new-badge"><i aria-hidden="true"></i><span data-i18n="dev.card.new">NEW</span></span>
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/novyra-download-manager.webp" alt="NOVYRA Download Manager: Windows download manager with browser capture" width="1000" height="562" loading="lazy" decoding="async"><noscript><img src="shots/novyra-download-manager.webp" alt="NOVYRA Download Manager: Windows download manager with browser capture" width="1000" height="562" loading="lazy" decoding="async"></noscript>
+                            <div class="site-placeholder" style="display:none;"><div class="placeholder-content"><h4 class="placeholder-title">NOVYRA Download Manager</h4><p class="placeholder-subtitle">WINDOWS APP</p></div></div>
+                        </div>
+                        <div class="website-overlay">
+                            <span class="overlay-title">NOVYRA Download Manager</span>
+                            <a href="https://github.com/MohamedFathi00/novyra-download-manager" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="project.detail.visit">Open project</a>
+                        </div>
+                    </div>
+                <span class="website-detail-hint">CLICK FOR DETAILS</span></div>
+
+                <div class="website-card glass-card" data-featured="false" data-project-type="Desktop application" data-mobile-preview="shots/novyra-system-fixer-mobile.webp" aria-hidden="false" tabindex="0" aria-haspopup="dialog" aria-label="CLICK FOR DETAILS: NOVYRA System Fixer">
+                    <div class="browser-frame">
+                        <div class="browser-bar">
+                            <div class="browser-dots"><span></span><span></span><span></span></div>
+                            <div class="browser-url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>github · system-fixer</div>
+                        </div>
+                        <div class="browser-viewport">
+                            <span class="luxury-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"></path></svg><span>WINDOWS APP</span></span>
+                            <span class="website-new-badge"><i aria-hidden="true"></i><span data-i18n="dev.card.new">NEW</span></span>
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/novyra-system-fixer.webp" alt="NOVYRA System Fixer: Windows repair and optimization app" width="1000" height="562" loading="lazy" decoding="async"><noscript><img src="shots/novyra-system-fixer.webp" alt="NOVYRA System Fixer: Windows repair and optimization app" width="1000" height="562" loading="lazy" decoding="async"></noscript>
+                            <div class="site-placeholder" style="display:none;"><div class="placeholder-content"><h4 class="placeholder-title">NOVYRA System Fixer</h4><p class="placeholder-subtitle">WINDOWS APP</p></div></div>
+                        </div>
+                        <div class="website-overlay">
+                            <span class="overlay-title">NOVYRA System Fixer</span>
+                            <a href="https://github.com/MohamedFathi00/novyra-system-fixer" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="project.detail.visit">Open project</a>
+                        </div>
+                    </div>
+                <span class="website-detail-hint">CLICK FOR DETAILS</span></div>
+
+                <div class="website-card glass-card" data-featured="false" data-project-type="Android application" data-mobile-preview="shots/adblock-pro-mobile.webp" aria-hidden="false" tabindex="0" aria-haspopup="dialog" aria-label="CLICK FOR DETAILS: AdBlock Pro">
+                    <div class="browser-frame">
+                        <div class="browser-bar">
+                            <div class="browser-dots"><span></span><span></span><span></span></div>
+                            <div class="browser-url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>adblock pro / private build</div>
+                        </div>
+                        <div class="browser-viewport">
+                            <span class="luxury-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"></path></svg><span>ANDROID APP</span></span>
+                            <span class="website-new-badge"><i aria-hidden="true"></i><span data-i18n="dev.card.new">NEW</span></span>
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/adblock-pro.webp" alt="AdBlock Pro: Android ad blocking and privacy app" width="1000" height="562" loading="lazy" decoding="async"><noscript><img src="shots/adblock-pro.webp" alt="AdBlock Pro: Android ad blocking and privacy app" width="1000" height="562" loading="lazy" decoding="async"></noscript>
+                            <div class="site-placeholder" style="display:none;"><div class="placeholder-content"><h4 class="placeholder-title">AdBlock Pro</h4><p class="placeholder-subtitle">ANDROID APP</p></div></div>
+                        </div>
+                        <div class="website-overlay">
+                            <span class="overlay-title">AdBlock Pro</span>
+                            
+                        </div>
+                    </div>
+                <span class="website-detail-hint">CLICK FOR DETAILS</span></div>
+
+            </div>
+            <div class="cinema-progress" aria-hidden="true">
+                <div class="cinema-progress-fill" id="websitesProgressFill"></div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <section class="cinema-section" id="motion" aria-label="Motion Graphics and Video Editing" style="height: 1679.03px;">
+        <div class="cinema-inner">
+            <div class="container cinema-intro">
+                <h2 class="section-title rv" style="text-align:left" data-i18n-html="motion.title"><span class="rv-word" style="--wi: 0;">Motion</span> <span class="rv-word" style="--wi: 1;"><em>Graphics</em></span></h2>
+                <p class="section-subtitle fade-in" style="text-align:left;margin:0;max-width:560px;" data-i18n="motion.sub">Short films and loops made in the browser: intros, openers and logo reveals, cut and timed end to end.</p>
+            </div>
+            <div class="cinema-row motion-grid" id="motionGrid">
+                <article class="motion-card glass-card">
+                    <button class="motion-card-open" type="button" data-motion-src="videos/stories-intro.mp4" data-motion-poster="videos/stories-intro-poster.webp" data-motion-title="NOVYRA Stories — Book Intro" data-motion-seconds="6" aria-label="NOVYRA Stories — Book Intro — Play film (0:06)">
+                        <span class="motion-thumb">
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="videos/stories-intro-poster.webp" alt="" width="540" height="960" loading="lazy" decoding="async"><noscript><img src="videos/stories-intro-poster.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></noscript>
+                            <video class="motion-preview" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" data-preview-src="videos/stories-intro-loop.mp4" tabindex="-1"></video>
+                            <span class="motion-play" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7z"></path></svg></span>
+                            <span class="motion-time" aria-hidden="true">0:06</span>
+                        </span>
+                        <span class="motion-body">
+                            <span class="motion-title">NOVYRA Stories — Book Intro</span>
+                            <span class="motion-tags"><span data-i18n="motion.tag.mg"></span><span data-i18n="motion.tag.ui"></span></span>
+                        </span>
+                    </button>
+                </article>
+
+                <article class="motion-card glass-card">
+                    <button class="motion-card-open" type="button" data-motion-src="videos/reels-opener.mp4" data-motion-poster="videos/reels-opener-poster.webp" data-motion-title="Reels Opener — Bold Type" data-motion-seconds="6" aria-label="Reels Opener — Bold Type — Play film (0:06)">
+                        <span class="motion-thumb">
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="videos/reels-opener-poster.webp" alt="" width="540" height="960" loading="lazy" decoding="async"><noscript><img src="videos/reels-opener-poster.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></noscript>
+                            <video class="motion-preview" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" data-preview-src="videos/reels-opener-loop.mp4" tabindex="-1"></video>
+                            <span class="motion-play" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7z"></path></svg></span>
+                            <span class="motion-time" aria-hidden="true">0:06</span>
+                        </span>
+                        <span class="motion-body">
+                            <span class="motion-title">Reels Opener — Bold Type</span>
+                            <span class="motion-tags"><span data-i18n="motion.tag.edit"></span><span data-i18n="motion.tag.data"></span></span>
+                        </span>
+                    </button>
+                </article>
+
+                <article class="motion-card glass-card">
+                    <button class="motion-card-open" type="button" data-motion-src="videos/logo-chroma.mp4" data-motion-poster="videos/logo-chroma-poster.webp" data-motion-title="Logo Reveal — Chroma Key" data-motion-seconds="6" aria-label="Logo Reveal — Chroma Key — Play film (0:06)">
+                        <span class="motion-thumb">
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="videos/logo-chroma-poster.webp" alt="" width="540" height="960" loading="lazy" decoding="async"><noscript><img src="videos/logo-chroma-poster.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></noscript>
+                            <video class="motion-preview" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" data-preview-src="videos/logo-chroma-loop.mp4" tabindex="-1"></video>
+                            <span class="motion-play" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7z"></path></svg></span>
+                            <span class="motion-time" aria-hidden="true">0:06</span>
+                        </span>
+                        <span class="motion-body">
+                            <span class="motion-title">Logo Reveal — Chroma Key</span>
+                            <span class="motion-tags"><span data-i18n="motion.tag.mg"></span><span data-i18n="motion.tag.3d"></span></span>
+                        </span>
+                    </button>
+                </article>
+
+                <article class="motion-card glass-card">
+                    <button class="motion-card-open" type="button" data-motion-src="videos/promo-board.mp4" data-motion-poster="videos/promo-board-poster.webp" data-motion-title="Promo Board — Portfolio" data-motion-seconds="6" aria-label="Promo Board — Portfolio — Play film (0:06)">
+                        <span class="motion-thumb">
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="videos/promo-board-poster.webp" alt="" width="540" height="960" loading="lazy" decoding="async"><noscript><img src="videos/promo-board-poster.webp" alt="" width="540" height="960" loading="lazy" decoding="async"></noscript>
+                            <video class="motion-preview" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" data-preview-src="videos/promo-board-loop.mp4" tabindex="-1"></video>
+                            <span class="motion-play" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7z"></path></svg></span>
+                            <span class="motion-time" aria-hidden="true">0:06</span>
+                        </span>
+                        <span class="motion-body">
+                            <span class="motion-title">Promo Board — Portfolio</span>
+                            <span class="motion-tags"><span data-i18n="motion.tag.mg"></span><span data-i18n="motion.tag.edit"></span></span>
+                        </span>
+                    </button>
+                </article>
+
+            </div>
+        </div>
+    </section>
+    <section class="cinema-section" id="projects" aria-label="My Projects" style="height: 3832.6px;">
+        <div class="cinema-inner">
+            <div class="container cinema-intro">
+                <h2 class="section-title rv" style="text-align:left" data-i18n-html="proj.title"><span class="rv-word" style="--wi: 0;">My</span> <span class="rv-word" style="--wi: 1;"><em>Projects</em></span></h2>
+                <p class="section-subtitle fade-in" style="text-align:left;margin:0;max-width:560px;" data-i18n="proj.sub">Identity, product and video work: brand systems, interfaces and short films.</p>
+            </div>
+            <div class="cinema-row projects-grid" id="projectsGrid">
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/raheeq.webp" alt="RAHEEQ Perfumes — Brand Identity" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/raheeq.webp" alt="RAHEEQ Perfumes — Brand Identity" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><span class="overlay-title">RAHEEQ Perfumes — Brand Identity</span><a href="https://www.behance.net/gallery/259277663/RAHEEQ-Perfumes-Brand-Identity" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on Behance</a></div>
+                    </div>
+                    <div class="project-info"><h3>RAHEEQ Perfumes — Brand Identity</h3><div class="project-meta"><span class="category-badge cat-gfx">Brand Identity</span><div class="project-tools"><span>Identity</span><span>Packaging</span></div></div></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/commercial-work.webp" alt="Commercial Work — AI Video Ads" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/commercial-work.webp" alt="Commercial Work — AI Video Ads" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><span class="overlay-title">Commercial Work — AI Video Ads</span><a href="https://www.behance.net/gallery/259275289/-Commercial-Work" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on Behance</a></div>
+                    </div>
+                    <div class="project-info"><h3>Commercial Work — AI Video Ads</h3><div class="project-meta"><span class="category-badge cat-video">AI Video</span><div class="project-tools"><span>Kling</span><span>Runway</span></div></div></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/novyra-brand.webp" alt="NOVYRA — Product Identity" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/novyra-brand.webp" alt="NOVYRA — Product Identity" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><span class="overlay-title">NOVYRA — Product Identity</span><a href="https://www.behance.net/-mohamedfathib" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on Behance</a></div>
+                    </div>
+                    <div class="project-info"><h3>NOVYRA — Product Identity</h3><div class="project-meta"><span class="category-badge cat-gfx">Brand Identity</span><div class="project-tools"><span>Logo</span><span>System</span></div></div></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/rank-ui.webp" alt="NOVYRA Rank — Product UI" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/rank-ui.webp" alt="NOVYRA Rank — Product UI" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><span class="overlay-title">NOVYRA Rank — Product UI</span><a href="https://www.behance.net/-mohamedfathib" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on Behance</a></div>
+                    </div>
+                    <div class="project-info"><h3>NOVYRA Rank — Product UI</h3><div class="project-meta"><span class="category-badge cat-gfx">Product Design</span><div class="project-tools"><span>Dashboards</span><span>Design system</span></div></div></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/blog-identity.webp" alt="Bain El Sotour — Editorial Identity" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/blog-identity.webp" alt="Bain El Sotour — Editorial Identity" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><span class="overlay-title">Bain El Sotour — Editorial Identity</span><a href="https://www.behance.net/-mohamedfathib" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on Behance</a></div>
+                    </div>
+                    <div class="project-info"><h3>Bain El Sotour — Editorial Identity</h3><div class="project-meta"><span class="category-badge cat-gfx">Editorial</span><div class="project-tools"><span>Navy & silver</span><span>Covers</span></div></div></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/music-artist.webp" alt="Mohamed Fathi — Music" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/music-artist.webp" alt="Mohamed Fathi — Music" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><span class="overlay-title">Mohamed Fathi — Music</span><a href="https://open.spotify.com/artist/1Pe59DPDyMKE37Zk65ssKn" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Listen</a></div>
+                    </div>
+                    <div class="project-info"><h3>Mohamed Fathi — Music</h3><div class="project-meta"><span class="category-badge cat-video">Music</span><div class="project-tools"><span>Singles</span><span>Artwork</span></div></div></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/tutorial-reels.webp" alt="Daily Tutorial Reels" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/tutorial-reels.webp" alt="Daily Tutorial Reels" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><span class="overlay-title">Daily Tutorial Reels</span><a href="https://www.youtube.com/@mohamedfathi.official" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Watch</a></div>
+                    </div>
+                    <div class="project-info"><h3>Daily Tutorial Reels</h3><div class="project-meta"><span class="category-badge cat-video">Video Series</span><div class="project-tools"><span>Edit</span><span>Captions</span></div></div></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/portfolio-web.webp" alt="Portfolio — Web Design" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/portfolio-web.webp" alt="Portfolio — Web Design" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><span class="overlay-title">Portfolio — Web Design</span><a href="https://mohamed-fathi-portfolio.pages.dev" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Open</a></div>
+                    </div>
+                    <div class="project-info"><h3>Portfolio — Web Design</h3><div class="project-meta"><span class="category-badge cat-gfx">Web Design</span><div class="project-tools"><span>HTML</span><span>CSS</span></div></div></div>
+                </div>
+
+            </div>
+            <div class="cinema-progress" aria-hidden="true">
+                <div class="cinema-progress-fill"></div>
+            </div>
+        </div>
+    </section>
+    <section class="cinema-section" id="graphic-design" aria-label="Graphic Design" style="height: 3351.48px;">
+        <div class="cinema-inner">
+            <div class="container cinema-intro">
+                <h2 class="section-title rv" style="text-align:left" data-i18n-html="design.title"><span class="rv-word" style="--wi: 0;">Graphic</span> <span class="rv-word" style="--wi: 1;"><em>Design</em></span></h2>
+                <p class="section-subtitle fade-in" style="text-align:left;margin:0;max-width:560px;" data-i18n="design.sub">Identities, covers, icons and ad boards, all built from the product they belong to.</p>
+            </div>
+            <div class="cinema-row gfx-grid" id="gfxGrid">
+<div class="partner-card glass-card">
+                    <div class="partner-edition"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 3 8 8-8 10-8-10 8-8Z"></path><path d="M4 11h16M12 3l-3 8 3 10 3-10-3-8Z"></path></svg><span data-i18n="partner.edition">PRODUCT STUDIO</span><span class="partner-monogram" aria-hidden="true">NV</span></div>
+                    <span class="partner-label" data-i18n="partner.label">MY STUDIO</span>
+                    <div class="partner-photo-wrap">
+                        <!-- 80 KB of 600x900 portrait for a 154 px circle. The WebP variants are
+                             pre-cropped to the exact centre square that object-fit:cover was already
+                             showing (crop 600x600 at y=150), so the framing is unchanged. -->
+                        
+                        <div class="partner-placeholder" style="display:grid;">N</div>
+                    </div>
+                    <h3 class="partner-name">NOVYRA</h3>
+                    <p class="partner-title" data-i18n="partner.title">Design &amp; product studio</p>
+                    <p class="partner-location">Alexandria, Egypt</p>
+                    <div class="partner-available"><span class="pulse-dot"></span> <span data-i18n="partner.available">Available for Freelance</span></div>
+                    <p class="partner-bio" data-i18n="partner.bio">NOVYRA is where the products live: a stories platform, an AI and SEO tools suite, and Windows apps. Design and code by the same hand.</p>
+                    <div class="partner-socials"><a href="https://www.behance.net/-mohamedfathib" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Behance (opens in new tab)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z"/></svg></a><a href="https://github.com/MohamedFathi00" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub (opens in new tab)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
+                </div>
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/raheeq-gfx.webp" alt="RAHEEQ Perfumes" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/raheeq-gfx.webp" alt="RAHEEQ Perfumes" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><a href="https://www.behance.net/gallery/259277663/RAHEEQ-Perfumes-Brand-Identity" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on Behance</a></div>
+                    </div>
+                    <div class="project-info"><h3>RAHEEQ Perfumes</h3><span class="category-badge cat-gfx">Brand Identity</span></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/novyra-identity.webp" alt="NOVYRA Identity" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/novyra-identity.webp" alt="NOVYRA Identity" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><a href="https://www.behance.net/-mohamedfathib" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on Behance</a></div>
+                    </div>
+                    <div class="project-info"><h3>NOVYRA Identity</h3><span class="category-badge cat-gfx">Logo System</span></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/blog-navy.webp" alt="Bain El Sotour" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/blog-navy.webp" alt="Bain El Sotour" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><a href="https://www.behance.net/-mohamedfathib" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on Behance</a></div>
+                    </div>
+                    <div class="project-info"><h3>Bain El Sotour</h3><span class="category-badge cat-gfx">Editorial Design</span></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/channel-art.webp" alt="Channel Art" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/channel-art.webp" alt="Channel Art" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><a href="https://www.behance.net/-mohamedfathib" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on Behance</a></div>
+                    </div>
+                    <div class="project-info"><h3>Channel Art</h3><span class="category-badge cat-gfx">Covers & Banners</span></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/icon-set.webp" alt="Silver Icon Set" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/icon-set.webp" alt="Silver Icon Set" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><a href="https://www.behance.net/-mohamedfathib" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on Behance</a></div>
+                    </div>
+                    <div class="project-info"><h3>Silver Icon Set</h3><span class="category-badge cat-gfx">3D Icons</span></div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-thumb">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-deferred-src="shots/promo-boards.webp" alt="Promo Boards" width="404" height="316" loading="lazy" decoding="async" role="button" tabindex="0"><noscript><img src="shots/promo-boards.webp" alt="Promo Boards" width="404" height="316" loading="lazy" decoding="async"></noscript>
+                        <div class="project-overlay"><a href="https://www.behance.net/-mohamedfathib" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on Behance</a></div>
+                    </div>
+                    <div class="project-info"><h3>Promo Boards</h3><span class="category-badge cat-gfx">Social Ads</span></div>
+                </div>
+
+            </div>
+            <div class="cinema-progress" aria-hidden="true">
+                <div class="cinema-progress-fill"></div>
+            </div>
+        </div>
+    </section>
+    <section class="section section-alt section-reveal" id="social">
+        <div class="container">
+            <h2 class="section-title rv" data-i18n-html="connect.title"><span class="rv-word" style="--wi: 0;">Stay</span> <span class="rv-word" style="--wi: 1;"><em>Connected</em></span></h2>
+            <p class="section-subtitle fade-in" data-i18n="connect.sub">One tap to every channel. Message me and let us build something that works.</p>
+
+            <div class="command-center project-order-card glass-card fade-in" id="commandCenter">
+                <span class="command-ambient command-ambient-one" aria-hidden="true"></span>
+                <span class="command-ambient command-ambient-two" aria-hidden="true"></span>
+                <div class="command-center-brand">
+                    <span class="order-mark" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l3 3v15H5V3h3Z"></path><path d="M9 3v4h6V3M8.5 12h7M8.5 16h5"></path></svg>
+                        <i></i>
+                    </span>
+                    <div class="command-center-copy">
+                        <span class="section-kicker" data-i18n="order.kicker">PREMIUM PROJECT REQUEST</span>
+                        <h3 data-i18n="order.title">Your next project starts with a better brief.</h3>
+                        <p data-i18n="order.subtitle">A focused private intake that turns your idea into clear scope, timing and next steps.</p>
+                    </div>
+                    <span class="command-system-pill order-booking-pill"><i></i><span data-i18n="order.open">BOOKING OPEN</span></span>
+                </div>
+                <div class="command-center-grid">
+                    <div class="command-status order-step-card">
+                        <span class="order-step-number">01</span>
+                        <span class="order-step-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"></path></svg></span>
+                        <span class="command-label" data-i18n="order.step1.label">CHOOSE THE SERVICE</span>
+                        <strong data-i18n="order.step1.value">Tell me what you need</strong>
+                        <small data-i18n="order.step1.help">Website · store · system · automation</small>
+                    </div>
+                    <div class="command-status order-step-card">
+                        <span class="order-step-number">02</span>
+                        <span class="order-step-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M10 14v6"></path></svg></span>
+                        <span class="command-label" data-i18n="order.step2.label">SHAPE THE BRIEF</span>
+                        <strong data-i18n="order.step2.value">Define scope and timing</strong>
+                        <small data-i18n="order.step2.help">Arabic or English · four quick steps</small>
+                    </div>
+                    <div class="command-status order-step-card">
+                        <span class="order-step-number">03</span>
+                        <span class="order-step-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg></span>
+                        <span class="command-label" data-i18n="order.step3.label">SEND PRIVATELY</span>
+                        <strong data-i18n="order.step3.value">Choose your contact channel</strong>
+                        <small data-i18n="order.step3.help">WhatsApp username · Telegram</small>
+                    </div>
+                </div>
+                <div class="command-center-actions">
+                    <span class="order-privacy">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s8-3 8-10V5l-8-3-8 3v7c0 7 8 10 8 10Z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                        <span data-i18n="order.privacy">Private contact · no account required</span>
+                    </span>
+                    <div class="order-action-buttons">
+                        <button class="btn order-concept-button" id="conceptStudioOpen" type="button" aria-haspopup="dialog" aria-controls="conceptStudioModal"><span data-i18n="order.concept">Open Concept Studio</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 3 9.7 8.7 4 11l5.7 2.3L12 19l2.3-5.7L20 11l-5.7-2.3L12 3Z"></path><path d="m19 3 .6 1.4L21 5l-1.4.6L19 7l-.6-1.4L17 5l1.4-.6L19 3Z"></path></svg></button>
+                        <button class="btn btn-primary order-start-button" type="button" data-launcher-open=""><span data-i18n="order.cta">Build your project brief</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="terminal-launchpad glass-card fade-in" aria-labelledby="terminalLaunchTitle">
+                <div class="terminal-launch-visual" aria-hidden="true">
+                    <span class="terminal-launch-orbit"></span>
+                    <span class="terminal-logo-glitch terminal-logo-glitch-a"></span>
+                    <span class="terminal-logo-glitch terminal-logo-glitch-b"></span>
+                    <img src="assets/logo-mark.webp" alt="" width="512" height="512" loading="lazy" decoding="async">
+                    <span class="terminal-launch-caret"></span>
+                </div>
+                <div class="terminal-launch-copy">
+                    <span class="section-kicker" data-i18n="terminal.launch.kicker">SECURE DEV TERMINAL</span>
+                    <h3 id="terminalLaunchTitle" data-i18n="terminal.launch.title">Enter the developer console.</h3>
+                    <p data-i18n="terminal.launch.desc">A local shell with a live boot sequence, project facts and a few commands worth typing.</p>
+                    <div class="terminal-launch-tags" aria-hidden="true"><span data-i18n="terminal.launch.interactive">Live boot</span><span data-i18n="terminal.launch.bilingual">Bilingual shell</span><span data-i18n="terminal.launch.fast">Root commands</span></div>
+                </div>
+                <button class="terminal-launch-button" id="terminalOpen" type="button" aria-haspopup="dialog" aria-controls="terminalModal">
+                    <span data-i18n="terminal.launch.open">Initialize Terminal</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
+                </button>
+            </div>
+
+            <div class="social-grid fade-in stagger-children">
+                <a href="https://wa.me/201208161641" target="_blank" rel="noopener noreferrer" class="social-card social-card-whatsapp social-card-featured">
+                    <span class="social-live-pill"><span class="live-dot"></span>MESSAGE ME</span>
+                    <div class="social-card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg></div>
+                    <div class="social-card-info">
+                        <span class="social-card-platform">WhatsApp</span>
+                        <span class="social-card-handle">+20 120 816 1641</span>
+                    </div>
+                    <div class="social-card-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg></div>
+                </a>
+
+                <a href="https://www.behance.net/-mohamedfathib" target="_blank" rel="noopener noreferrer" class="social-card social-card-behance">
+                    <div class="social-card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z"></path></svg></div>
+                    <div class="social-card-info">
+                        <span class="social-card-platform">Behance</span>
+                        <span class="social-card-handle">/-mohamedfathib</span>
+                    </div>
+                    <div class="social-card-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg></div>
+                </a>
+
+                <a href="https://github.com/MohamedFathi00" target="_blank" rel="noopener noreferrer" class="social-card social-card-github">
+                    <div class="social-card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg></div>
+                    <div class="social-card-info">
+                        <span class="social-card-platform">GitHub</span>
+                        <span class="social-card-handle">@MohamedFathi00</span>
+                    </div>
+                    <div class="social-card-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg></div>
+                </a>
+
+                <a href="https://www.youtube.com/@mohamedfathi.official" target="_blank" rel="noopener noreferrer" class="social-card social-card-youtube">
+                    <div class="social-card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg></div>
+                    <div class="social-card-info">
+                        <span class="social-card-platform">YouTube</span>
+                        <span class="social-card-handle">@mohamedfathi.official</span>
+                    </div>
+                    <div class="social-card-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg></div>
+                </a>
+
+                <a href="https://open.spotify.com/artist/1Pe59DPDyMKE37Zk65ssKn" target="_blank" rel="noopener noreferrer" class="social-card social-card-spotify">
+                    <div class="social-card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg></div>
+                    <div class="social-card-info">
+                        <span class="social-card-platform">Spotify</span>
+                        <span class="social-card-handle">Mohamed Fathi</span>
+                    </div>
+                    <div class="social-card-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg></div>
+                </a>
+
+                <a href="https://mohamed-fathi-portfolio.pages.dev" target="_blank" rel="noopener noreferrer" class="social-card social-card-portfolio">
+                    <div class="social-card-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"></path></svg></div>
+                    <div class="social-card-info">
+                        <span class="social-card-platform">Portfolio</span>
+                        <span class="social-card-handle">mohamed-fathi-portfolio</span>
+                    </div>
+                    <div class="social-card-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg></div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+    <section class="section" id="journey">
+        <div class="container">
+            <h2 class="section-title journey-heading rv" data-i18n-html="journey.title"><span class="rv-word" style="--wi: 0;">My</span> <span class="rv-word" style="--wi: 1;"><em>Journey</em></span></h2>
+            <p class="journey-lead fade-in" data-i18n="journey.lead">Six chapters: from the first lines of code to a studio with products in the wild.</p>
+            <div class="journey reveal-on">
+                <div class="journey-item" style="--j-color:#3b82f6;"><div class="journey-card glass-card"><div class="journey-top"><span class="journey-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg></span><span class="journey-year">01</span></div><h3 class="journey-title">First lines</h3><p class="journey-desc">Started writing code, breaking things and rebuilding them until they worked.</p></div></div>
+                <div class="journey-item" style="--j-color:#6366f1;"><div class="journey-card glass-card"><div class="journey-top"><span class="journey-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg></span><span class="journey-year">02</span></div><h3 class="journey-title">NOVYRA</h3><p class="journey-desc">Started NOVYRA as my own studio: products to own and run, not one-off projects.</p></div></div>
+                <div class="journey-item" style="--j-color:#a855f7;"><div class="journey-card glass-card"><div class="journey-top"><span class="journey-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"></path></svg></span><span class="journey-year">03</span></div><h3 class="journey-title">NOVYRA Stories</h3><p class="journey-desc">Built a platform for reading and writing novels and short stories, in Arabic and English.</p></div></div>
+                <div class="journey-item" style="--j-color:#22c55e;"><div class="journey-card glass-card"><div class="journey-top"><span class="journey-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span><span class="journey-year">04</span></div><h3 class="journey-title">Real software</h3><p class="journey-desc">NOVYRA Rank, Download Manager and System Fixer: tools with installers, updates and users.</p></div></div>
+                <div class="journey-item" style="--j-color:#06b6d4;"><div class="journey-card glass-card"><div class="journey-top"><span class="journey-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.6 4.6L18 9l-4.4 1.4L12 15l-1.6-4.6L6 9l4.4-1.4z"></path><path d="M5 16l.8 2.2L8 19l-2.2.8L5 22l-.8-2.2L2 19l2.2-.8z"></path></svg></span><span class="journey-year">05</span></div><h3 class="journey-title">Media</h3><p class="journey-desc">Video, reels and music. Same eye for detail, a different screen.</p></div></div>
+                <div class="journey-item" style="--j-color:var(--accent);"><div class="journey-card glass-card"><div class="journey-top"><span class="journey-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg></span><span class="journey-year">06</span></div><h3 class="journey-title">Now</h3><p class="journey-desc">Building in Arabic and English, keeping the stack small and the work honest, and taking on selected client projects.</p></div></div>
+                <div class="journey-comet" aria-hidden="true"></div></div>
+        </div>
+    </section>
+    </main>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-watermark" data-i18n="footer.watermark">LET'S WORK TOGETHER</div>
+            <div class="footer-content">
+                <div class="footer-brand"><a href="#hero" class="nav-logo" aria-label="Mohamed Fathi home" data-i18n-aria="a11y.home">MOHAMED&nbsp;<span class="accent">FATHI</span></a><p data-i18n="footer.role">Developer &amp; creator · Alexandria, Egypt</p></div>
+                <div class="footer-nav">
+                    <a href="#about" data-i18n="nav.about">About</a><a href="#websites" data-i18n="nav.devwork">Dev Work</a><a href="#motion" data-i18n="nav.motion">Motion</a><a href="#projects" data-i18n="nav.projects">Projects</a><a href="#graphic-design" data-i18n="nav.design">Design</a><a href="#social" data-i18n="nav.connect">Connect</a>
+                </div>
+                <div class="footer-socials"><a href="https://wa.me/201208161641" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="WhatsApp (opens in new tab)" data-i18n-aria="a11y.telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a><a href="https://www.behance.net/-mohamedfathib" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Behance (opens in new tab)" data-i18n-aria="a11y.behance"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z"/></svg></a><a href="https://github.com/MohamedFathi00" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub (opens in new tab)" data-i18n-aria="a11y.linkedin"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
+            </div>
+            <div class="footer-bottom"><p data-i18n="footer.copy">© 2026 Mohamed Fathi. Built by hand in Alexandria, Egypt.</p></div>
+        </div>
+    </footer>
+
+    <nav class="mobile-dock" aria-label="Quick navigation" data-i18n-aria="dock.aria">
+        <a href="#hero" class="active"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m3 11 9-8 9 8"></path><path d="M5 10v10h14V10M9 20v-6h6v6"></path></svg><span data-i18n="dock.home">Home</span></a>
+        <a href="#websites"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M8 4v5"></path></svg><span data-i18n="dock.work">Work</span></a>
+        <button type="button" data-launcher-open="" class="mobile-dock-launch"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg><span data-i18n="dock.start">Start</span></button>
+        <a href="#projects"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m12 3 1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3Z"></path><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"></path></svg><span data-i18n="dock.create">Create</span></a>
+        <a href="#social"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3 1.5-5A7 7 0 0 1 3 12a7 7 0 0 1 7-7h7a4 4 0 0 1 4 4v6Z"></path></svg><span data-i18n="dock.connect">Connect</span></a>
+    </nav>
+
+    <div class="universe-modal" id="conceptStudioModal" role="dialog" aria-modal="true" aria-labelledby="conceptStudioTitle" aria-hidden="true" data-palette="crimson" data-lang="en" style="--concept-ui-rgb: 225,29,46;">
+        <div class="universe-backdrop concept-studio-backdrop" data-modal-close="conceptStudioModal"></div>
+        <div class="universe-panel concept-studio-dialog">
+            <button class="universe-close" type="button" data-modal-close="conceptStudioModal" aria-label="Close" data-i18n-aria="a11y.close">×</button>
+            <header class="concept-studio-head">
+                <div><span class="section-kicker" data-concept-copy="kicker">YOUR PROJECT / FIRST DIRECTION</span><h2 id="conceptStudioTitle" data-concept-copy="title">Make it feel like you.</h2></div>
+                <span class="concept-live-pill"><i></i><span data-concept-copy="live">LIVE PREVIEW</span></span>
+                <p data-concept-copy="desc">Choose a visual system and the sections you need. The preview responds instantly.</p>
+            </header>
+            <div class="concept-studio-layout">
+                <form class="concept-controls" id="conceptControls">
+                    <fieldset>
+                        <legend><span>01</span><b data-concept-copy="style">Visual direction</b></legend>
+                        <div class="concept-choice-grid" data-concept-group="style">
+                            <button class="active" type="button" data-value="cinematic" aria-pressed="true"><i class="concept-choice-icon concept-icon-cinematic" aria-hidden="true"></i><strong data-concept-copy="cinematic">Cinematic</strong><small data-concept-copy="cinematicHelp">Bold, atmospheric, story-led</small></button>
+                            <button type="button" data-value="minimal" aria-pressed="false"><i class="concept-choice-icon concept-icon-minimal" aria-hidden="true"></i><strong data-concept-copy="minimal">Minimal</strong><small data-concept-copy="minimalHelp">Clean, direct, conversion-led</small></button>
+                            <button type="button" data-value="editorial" aria-pressed="false"><i class="concept-choice-icon concept-icon-editorial" aria-hidden="true"></i><strong data-concept-copy="editorial">Editorial</strong><small data-concept-copy="editorialHelp">Premium, typographic, refined</small></button>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend><span>02</span><b data-concept-copy="palette">Color signal</b></legend>
+                        <div class="concept-palette" data-concept-group="palette">
+                            <button class="active palette-crimson" type="button" data-value="crimson" aria-label="Crimson" aria-pressed="true"><i></i><span data-concept-copy="crimson">Crimson</span></button>
+                            <button class="palette-cyan" type="button" data-value="cyan" aria-label="Cyber cyan" aria-pressed="false"><i></i><span data-concept-copy="cyan">Cyber cyan</span></button>
+                            <button class="palette-violet" type="button" data-value="violet" aria-label="Violet" aria-pressed="false"><i></i><span data-concept-copy="violet">Violet</span></button>
+                            <button class="palette-gold" type="button" data-value="gold" aria-label="Signal gold" aria-pressed="false"><i></i><span data-concept-copy="gold">Signal gold</span></button>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend><span>03</span><b data-concept-copy="density">Experience depth</b></legend>
+                        <div class="concept-density" data-concept-group="density">
+                            <button class="active" type="button" data-value="focused" aria-pressed="true"><strong data-concept-copy="focused">Focused</strong><small data-concept-copy="focusedHelp">Fast path to action</small></button>
+                            <button type="button" data-value="immersive" aria-pressed="false"><strong data-concept-copy="immersive">Immersive</strong><small data-concept-copy="immersiveHelp">Richer story and motion</small></button>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend><span>04</span><b data-concept-copy="sections">Required sections</b></legend>
+                        <div class="concept-sections" id="conceptSections">
+                            <label><input type="checkbox" value="Hero" data-label-ar="الواجهة الرئيسية" checked=""><span data-concept-copy="hero">Hero</span></label>
+                            <label><input type="checkbox" value="Services" data-label-ar="الخدمات" checked=""><span data-concept-copy="services">Services</span></label>
+                            <label><input type="checkbox" value="Portfolio" data-label-ar="الأعمال" checked=""><span data-concept-copy="portfolio">Portfolio</span></label>
+                            <label><input type="checkbox" value="Social proof" data-label-ar="آراء وتجارب العملاء"><span data-concept-copy="proof">Social proof</span></label>
+                            <label><input type="checkbox" value="Store" data-label-ar="المتجر"><span data-concept-copy="store">Store</span></label>
+                            <label><input type="checkbox" value="Contact" data-label-ar="التواصل" checked=""><span data-concept-copy="contact">Contact</span></label>
+                        </div>
+                    </fieldset>
+                </form>
+                <div class="concept-preview-shell" id="conceptPreview" data-style="cinematic" data-palette="crimson" data-density="focused" style="--concept-sections: 4;">
+                    <div class="concept-browser-bar"><span><i></i><i></i><i></i></span><b>YOUR-PROJECT.PREVIEW</b><em data-concept-copy="rendering">REAL-TIME DIRECTION</em></div>
+                    <div class="concept-preview-page">
+                        <nav><strong>BRAND<span>.</span></strong><i></i><i></i><i></i><button type="button" data-concept-copy="previewCta">START</button></nav>
+                        <section class="concept-preview-hero">
+                            <div class="concept-preview-copy"><small data-concept-copy="previewEyebrow">BUILT AROUND YOUR GOAL</small><h3 data-concept-copy="previewTitle">Your idea. Impossible to ignore.</h3><p data-concept-copy="previewText">Clear story. Confident structure. One focused next step.</p><span><b data-concept-copy="previewExplore">Explore</b><i></i></span></div>
+                            <div class="concept-preview-art"><i></i><i></i><i></i><strong>01</strong></div>
+                        </section>
+                        <section class="concept-preview-modules" id="conceptPreviewModules"><article data-section="Hero"><small>01</small><b>Hero</b><p class="concept-module-summary">Your first impression</p><i></i><i></i></article><article data-section="Services"><small>02</small><b>Services</b><p class="concept-module-summary">What you offer</p><i></i><i></i></article><article data-section="Portfolio"><small>03</small><b>Portfolio</b><p class="concept-module-summary">Selected work</p><i></i><i></i></article><article data-section="Contact"><small>04</small><b>Contact</b><p class="concept-module-summary">An easy way to connect</p><i></i><i></i></article></section>
+                        <footer><span>DESKTOP / MOBILE</span><b data-concept-copy="previewFooter">READY TO SHAPE</b></footer>
+                    </div>
+                    <div class="concept-preview-status" aria-live="polite"><i></i><span id="conceptPreviewStatus">Cinematic · Crimson · Focused · 4 sections</span></div>
+                </div>
+            </div>
+            <footer class="concept-studio-actions"><button class="btn btn-outline" id="conceptReset" type="button" data-concept-copy="reset">Reset direction</button><button class="btn btn-primary" id="conceptApply" type="button"><span data-concept-copy="apply">Use this direction</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></button></footer>
+        </div>
+    </div>
+
+    <div class="universe-modal motion-modal" id="motionPlayerModal" role="dialog" aria-modal="true" aria-labelledby="motionPlayerTitle" aria-hidden="true">
+        <div class="universe-backdrop" data-modal-close="motionPlayerModal"></div>
+        <div class="universe-panel motion-player-panel">
+            <button class="universe-close" type="button" data-modal-close="motionPlayerModal" aria-label="Close" data-i18n-aria="a11y.close">×</button>
+            <div class="motion-player-stage">
+                <!-- src is attached on open and detached on close so a closed dialog
+                     never holds a decoded buffer or keeps downloading. -->
+                <video id="motionPlayer" class="motion-player-video" controls="" playsinline="" preload="none" controlslist="nodownload noplaybackrate" disablepictureinpicture=""></video>
+            </div>
+            <h3 class="motion-player-title" id="motionPlayerTitle"></h3>
+            <span class="sr-only" id="motionPlayWord" data-i18n="motion.play">Play showreel</span>
+        </div>
+    </div>
+
+    <div class="universe-modal" id="projectDetailModal" role="dialog" aria-modal="true" aria-labelledby="projectDetailTitle" aria-hidden="true">
+        <div class="universe-backdrop project-detail-backdrop" data-modal-close="projectDetailModal"></div>
+        <div class="universe-panel project-detail-dialog">
+            <button class="universe-close" type="button" data-modal-close="projectDetailModal" aria-label="Close" data-i18n-aria="a11y.close">×</button>
+            <div class="project-detail-layout">
+                <div class="project-detail-media" data-preview-mode="desktop" data-story-view="after">
+                    <div class="project-detail-preview-stage">
+                        <img id="projectDetailImage" alt="">
+                        <div class="project-detail-blueprint" id="projectDetailBlueprint" aria-hidden="true">
+                            <div class="project-blueprint-top"><span data-project-story-copy="blueprint">PLANNING BLUEPRINT</span><b id="projectBlueprintCode">MV / 01 / 20</b></div>
+                            <div class="project-blueprint-hero"><small id="projectBlueprintSector">DIGITAL PRODUCT</small><h3 id="projectBlueprintTitle">Project</h3><p id="projectBlueprintSummary">Structure, story and conversion path before the final visual layer.</p><span></span></div>
+                            <div class="project-blueprint-blocks"><article><small>01</small><b data-project-story-copy="story">STORY</b><i></i><i></i></article><article><small>02</small><b data-project-story-copy="experience">EXPERIENCE</b><i></i><i></i></article><article><small>03</small><b data-project-story-copy="action">ACTION</b><i></i><i></i></article></div>
+                            <div class="project-blueprint-axis" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                        </div>
+                    </div>
+                    <div class="project-detail-story-switch" id="projectDetailStorySwitch" role="group" aria-label="Before and after project view">
+                        <span data-project-story-copy="evolution">PROJECT EVOLUTION</span>
+                        <div><button type="button" data-project-story="before" aria-pressed="false"><i></i><span data-project-story-copy="before">Before</span></button><button class="active" type="button" data-project-story="after" aria-pressed="true"><i></i><span data-project-story-copy="after">After</span></button></div>
+                        <span class="sr-only" id="projectDetailStoryStatus" aria-live="polite"></span>
+                    </div>
+                    <div class="project-detail-preview-switch" id="projectDetailPreviewSwitch" role="group" aria-label="Project preview size" data-i18n-aria="project.detail.preview.aria">
+                        <button class="active" type="button" data-project-preview="desktop" aria-pressed="true">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg>
+                            <span data-i18n="project.detail.desktop">Desktop</span>
+                        </button>
+                        <button type="button" data-project-preview="mobile" aria-pressed="false" disabled="">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"></rect><path d="M11 18h2"></path></svg>
+                            <span data-i18n="project.detail.mobile">Mobile</span>
+                        </button>
+                        <span class="sr-only" id="projectDetailPreviewStatus" aria-live="polite">Current preview: desktop</span>
+                    </div>
+                    <div class="project-detail-gallery-controls" id="projectDetailGalleryControls" hidden="">
+                        <button class="project-detail-gallery-nav project-detail-gallery-prev" id="projectDetailPrev" type="button" aria-label="Previous" data-i18n-aria="a11y.prev">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+                        </button>
+                        <span class="project-detail-gallery-counter" aria-live="polite"><strong id="projectDetailMediaCurrent">1</strong><i>/</i><span id="projectDetailMediaTotal">14</span></span>
+                        <button class="project-detail-gallery-nav project-detail-gallery-next" id="projectDetailNext" type="button" aria-label="Next" data-i18n-aria="a11y.next">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                        </button>
+                    </div>
+                    <span class="project-detail-grid" aria-hidden="true"></span>
+                    <span class="project-detail-scan" aria-hidden="true"></span>
+                    <p id="projectDetailPreviewNote" class="project-detail-preview-note">No mobile capture available for this project. View the full preview here or visit the website.</p>
+                    <div class="project-detail-media-hud"><span id="projectDetailIndex">PROJECT 01 / 20</span><span class="project-detail-live"><i></i><span data-i18n="project.detail.preview">PROJECT PREVIEW</span></span></div>
+                </div>
+                <div class="project-detail-content">
+                    <span class="section-kicker" data-i18n="project.detail.kicker">PROJECT INTELLIGENCE</span>
+                    <h2 id="projectDetailTitle">Project</h2>
+                    <p class="project-detail-summary" id="projectDetailSummary"></p>
+                    <div class="project-detail-scenes" id="projectDetailScenes" role="group" aria-label="Project screenshots" data-i18n-aria="project.detail.scenes" hidden=""></div>
+                    <div class="project-detail-tags" id="projectDetailTags"></div>
+                    <div class="project-detail-highlights" id="projectDetailHighlights"></div>
+                    <div class="project-detail-utility-actions">
+                        <button class="project-detail-utility" id="projectDetailShortlist" type="button" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z"></path></svg><span data-i18n="project.detail.shortlist">Add to shortlist</span></button>
+                        <button class="project-detail-utility" id="projectDetailShare" type="button"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"></path></svg><span data-i18n="project.detail.share">Share project</span></button>
+                        <span class="sr-only" id="projectDetailActionStatus" aria-live="polite"></span>
+                    </div>
+                    <div class="project-detail-address"><span data-i18n="project.detail.address">LIVE ADDRESS</span><strong id="projectDetailAddress">Private delivery</strong></div>
+                    <div class="project-detail-actions">
+                        <a class="btn btn-primary" id="projectDetailVisit" href="#" target="_blank" rel="noopener noreferrer"><span data-i18n="project.detail.visit">Visit live website</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a>
+                        <a class="btn btn-outline" id="projectDetailAdmin" target="_blank" rel="noopener noreferrer" hidden=""><span data-i18n="project.detail.admin">Explore admin demo</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M3 9h18M9 9v12"></path></svg></a>
+                        <button class="btn btn-outline" id="projectDetailSimilar" type="button" data-launcher-open="" data-modal-close="projectDetailModal" data-i18n="cases.similar">Build something similar</button>
+                    </div>
+                    <div class="project-detail-project-nav" aria-label="Browse website projects" data-i18n-aria="project.detail.browse.aria">
+                        <button id="projectDetailProjectPrev" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg><span data-i18n="project.detail.previous">Previous</span></button>
+                        <span><small data-i18n="project.detail.browse">BROWSE PROJECTS</small><strong id="projectDetailProjectCounter">1 / 20</strong></span>
+                        <button id="projectDetailProjectNext" type="button"><span data-i18n="project.detail.next">Next</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="universe-modal" id="projectLauncherModal" role="dialog" aria-modal="true" aria-labelledby="launcherTitle" aria-hidden="true" data-brief-lang="en" lang="en">
+        <div class="universe-backdrop" data-modal-close="projectLauncherModal"></div>
+        <div class="universe-panel launcher-dialog">
+            <button class="universe-close" type="button" data-modal-close="projectLauncherModal" aria-label="Close project request">×</button>
+            <header class="launcher-head">
+                <div class="launcher-head-topline">
+                    <span class="section-kicker" data-launcher-copy="kicker">PROJECT REQUEST</span>
+                    <div class="launcher-language" id="launcherLanguage" role="group" aria-label="Project form language">
+                        <span class="launcher-language-label"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path></svg><b data-launcher-copy="languageLabel">FORM LANGUAGE</b></span>
+                        <button type="button" data-launcher-lang="ar" aria-pressed="false"><i aria-hidden="true">ع</i><b>العربية</b></button>
+                        <button type="button" data-launcher-lang="en" aria-pressed="true" class="active"><i aria-hidden="true">EN</i><b>English</b></button>
+                    </div>
+                </div>
+                <h2 id="launcherTitle" data-launcher-copy="title">Turn your idea into a clear brief.</h2>
+                <p data-launcher-copy="desc">Four focused steps, then send your request privately.</p>
+            </header>
+            <div class="launcher-reference" id="launcherReference" hidden="">
+                <span class="launcher-reference-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07.07l2-2a5 5 0 0 0-7.07-7.07l-1.15 1.15"></path><path d="M14 11a5 5 0 0 0-7.07-.07l-2 2A5 5 0 0 0 12 20l1.15-1.15"></path></svg></span>
+                <span class="launcher-reference-copy"><small data-launcher-copy="reference">REFERENCE PROJECT</small><strong id="launcherReferenceTitle">Project</strong></span>
+                <button id="launcherReferenceClear" type="button" aria-label="Clear reference project">×</button>
+            </div>
+            <div class="launcher-progress" aria-label="Project brief progress">
+                <span class="active" data-launcher-dot="1">1</span><i></i><span data-launcher-dot="2">2</span><i></i><span data-launcher-dot="3">3</span><i></i><span data-launcher-dot="4">4</span>
+            </div>
+            <div class="launcher-body" id="launcherBody">
+                <section class="launcher-step active" data-launcher-step="1">
+                    <h3 data-launcher-copy="step1">What do you want to build?</h3>
+                    <div class="launcher-options" data-launcher-field="type">
+                        <button type="button" data-value="Website / web app" data-label-ar="موقع أو تطبيق ويب" data-label-en="Website / Web App">Website / Web App</button>
+                        <button type="button" data-value="E-commerce store" data-label-ar="متجر إلكتروني" data-label-en="E-commerce">E-commerce</button>
+                        <button type="button" data-value="Platform, dashboard or automation" data-label-ar="منصة أو لوحة تحكم أو أتمتة" data-label-en="Platform / Automation">Platform / Automation</button>
+                        <button type="button" data-value="AI creative campaign" data-label-ar="حملة إبداعية بالذكاء الاصطناعي" data-label-en="AI Campaign">AI Campaign</button>
+                        <button type="button" data-value="Content and media work" data-label-ar="شغل محتوى وميديا" data-label-en="Content &amp; Media">Content &amp; Media</button>
+                    </div>
+                </section>
+                <section class="launcher-step" data-launcher-step="2" hidden="">
+                    <h3 data-launcher-copy="step2">Where is the project now?</h3>
+                    <div class="launcher-options" data-launcher-field="stage">
+                        <button type="button" data-value="A new project from scratch" data-label-ar="مشروع جديد من الصفر" data-label-en="New from scratch">New from scratch</button>
+                        <button type="button" data-value="An existing project that needs improvement" data-label-ar="مشروع موجود ومحتاج تطوير" data-label-en="Improve existing">Improve existing</button>
+                        <button type="button" data-value="A clear idea that needs product direction" data-label-ar="فكرة واضحة ومحتاجة توجيه" data-label-en="Need direction">Need direction</button>
+                    </div>
+                </section>
+                <section class="launcher-step" data-launcher-step="3" hidden="">
+                    <h3 data-launcher-copy="step3">How big is the first release?</h3>
+                    <div class="launcher-options" data-launcher-field="scope">
+                        <button type="button" data-value="Focused launch with the essentials" data-label-ar="نسخة أولى مركزة بالأساسيات" data-label-en="Focused launch">Focused launch</button>
+                        <button type="button" data-value="Complete product experience" data-label-ar="تجربة منتج متكاملة" data-label-en="Complete experience">Complete experience</button>
+                        <button type="button" data-value="Advanced system with integrations" data-label-ar="نظام متقدم وتكاملات" data-label-en="Advanced system">Advanced system</button>
+                    </div>
+                    <h3 class="launcher-subquestion" data-launcher-copy="timeline">Preferred timing</h3>
+                    <div class="launcher-options launcher-options-compact" data-launcher-field="timeline">
+                        <button type="button" data-value="As soon as possible" data-label-ar="في أسرع وقت" data-label-en="ASAP">ASAP</button>
+                        <button type="button" data-value="Within 2 to 4 weeks" data-label-ar="من أسبوعين لأربع أسابيع" data-label-en="2 to 4 weeks">2 to 4 weeks</button>
+                        <button type="button" data-value="Flexible timeline" data-label-ar="الوقت مرن" data-label-en="Flexible">Flexible</button>
+                    </div>
+                </section>
+                <section class="launcher-step" data-launcher-step="4" hidden="">
+                    <h3 data-launcher-copy="step4">Add the useful context.</h3>
+                    <label class="launcher-field"><span data-launcher-copy="details">Project details</span><textarea id="launcherDetails" rows="5" maxlength="900" placeholder="Goals, audience, must-have features..." dir="ltr"></textarea></label>
+                    <label class="launcher-field"><span data-launcher-copy="link">Reference or current link (optional)</span><input id="launcherLink" type="url" inputmode="url" placeholder="https://" autocomplete="url" dir="ltr"></label>
+                    <div class="voice-brief" id="voiceBrief">
+                        <div class="voice-brief-head"><span class="voice-brief-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"></path></svg></span><div><strong data-voice-copy="title">Add a voice brief</strong><small data-voice-copy="help">Recorded only on your device. Maximum 2 minutes.</small></div><time id="voiceBriefTimer">00:00</time></div>
+                        <canvas id="voiceWaveform" width="720" height="84" aria-hidden="true"></canvas>
+                        <div class="voice-brief-actions">
+                            <button class="voice-action voice-record" id="voiceRecord" type="button"><i></i><span data-voice-copy="record">Start recording</span></button>
+                            <button class="voice-action voice-stop" id="voiceStop" type="button" hidden=""><span aria-hidden="true"></span><b data-voice-copy="stop">Stop</b></button>
+                            <button class="voice-action" id="voiceShare" type="button" hidden=""><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"></path></svg><span data-voice-copy="share">Share audio</span></button>
+                            <button class="voice-action" id="voiceDownload" type="button" hidden=""><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"></path></svg><span data-voice-copy="download">Download</span></button>
+                            <button class="voice-action voice-delete" id="voiceDelete" type="button" hidden=""><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M8 10v7M12 10v7M16 10v7M5 6l1 15h12l1-15"></path></svg><span data-voice-copy="remove">Remove</span></button>
+                        </div>
+                        <audio id="voicePlayback" controls="" preload="metadata" hidden=""></audio>
+                        <p class="voice-brief-status" id="voiceBriefStatus" aria-live="polite" data-voice-copy="idle" data-voice-state="idle">Optional: explain the idea naturally instead of typing everything.</p>
+                    </div>
+                </section>
+                <section class="launcher-result" id="launcherResult" hidden="">
+                    <span class="launcher-result-icon" aria-hidden="true">✓</span>
+                    <h3 data-launcher-copy="ready">Your brief is ready.</h3>
+                    <p data-launcher-copy="readyDesc">Review it, copy it, or send it through your preferred channel.</p>
+                    <div class="launcher-estimate" id="launcherEstimate">
+                        <span class="launcher-estimate-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9M10 19V5M16 19v-7M22 19V2"></path><path d="M2 19h22"></path></svg></span>
+                        <div><small data-launcher-copy="estimateKicker">INITIAL DIRECTION</small><strong id="launcherEstimateLevel">Focused build</strong><p id="launcherEstimateNote">Final timing is confirmed after reviewing the complete brief.</p></div>
+                        <span class="launcher-estimate-time"><small data-launcher-copy="estimateTime">EXPECTED RANGE</small><b id="launcherEstimateTime">7 to 14 days</b></span>
+                    </div>
+                    <pre id="launcherSummary"></pre>
+                    <div class="launcher-result-actions">
+                        <div class="launcher-result-tools">
+                            <button class="btn btn-outline" id="launcherEdit" type="button" data-launcher-copy="edit">Edit answers</button>
+                            <button class="btn btn-outline" id="launcherCopy" type="button" data-launcher-copy="copy">Copy brief</button>
+                        </div>
+                        <span class="launcher-send-label" data-launcher-copy="sendLabel">CHOOSE WHERE TO SEND</span>
+                        <div class="launcher-contact-actions" aria-label="Project contact options" id="launcherContactActions">
+                            <a class="btn launcher-contact launcher-contact-whatsapp" id="launcherWhatsApp" href="https://wa.me/201208161641" target="_blank" rel="noopener noreferrer" aria-label="Send the project brief to Mohamed on WhatsApp">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.296-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.148-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.133-.132.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.065 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.626.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.002-5.45 4.438-9.886 9.892-9.886a9.82 9.82 0 0 1 7.021 2.91 9.83 9.83 0 0 1 2.9 7.025c-.003 5.45-4.439 9.884-9.929 9.884M20.52 3.449A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.423-8.452z"></path></svg>
+                                <span class="launcher-contact-copy"><strong data-launcher-copy="whatsapp">WhatsApp</strong><small dir="ltr">+20 120 816 1641</small></span>
+                            </a>
+                            <a class="btn launcher-contact launcher-contact-telegram" id="launcherTelegram" href="https://t.me/share/url?url=" target="_blank" rel="noopener noreferrer" aria-label="Send the project brief on Telegram">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path></svg>
+                                <span class="launcher-contact-copy"><strong data-launcher-copy="telegram">Telegram</strong><small dir="ltr">Telegram</small></span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <footer class="launcher-nav" id="launcherNav"><button class="btn btn-outline" id="launcherBack" type="button" data-launcher-copy="back" disabled="">Back</button><span class="launcher-validation" id="launcherValidation" aria-live="polite"></span><button class="btn btn-primary" id="launcherNext" type="button">Continue</button></footer>
+        </div>
+    </div>
+
+    <div class="universe-modal" id="terminalModal" role="dialog" aria-modal="true" aria-labelledby="terminalTitle" aria-hidden="true">
+        <div class="universe-backdrop" data-modal-close="terminalModal"></div>
+        <div class="universe-panel terminal-dialog">
+            <span class="terminal-ambient" aria-hidden="true"></span>
+            <div class="terminal-bar">
+                <span class="terminal-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="terminal-title-wrap"><strong id="terminalTitle">mohamed@portfolio:~</strong><small><i></i><span data-i18n="terminal.secure">secure interactive session</span></small></span>
+                <button type="button" data-modal-close="terminalModal" aria-label="Close" data-i18n-aria="a11y.close">×</button>
+            </div>
+            <div class="terminal-meta" aria-hidden="true"><span><i></i>MOHAMED_OS 1.0</span><span id="terminalMode">DARK / EN</span><time id="terminalClock">23:12:34</time></div>
+            <div class="terminal-identity-hud">
+                <div class="terminal-identity-logo" aria-hidden="true"><span></span><img src="assets/logo-mark.webp" alt="" width="512" height="512" loading="lazy" decoding="async"></div>
+                <div class="terminal-identity-copy"><small data-i18n="terminal.node">AUTHENTICATED DEV NODE</small><strong>MOHAMED FATHI // ROOT SHELL</strong><span><i></i><span data-i18n="terminal.encrypted">ENCRYPTED LOCAL SESSION</span></span></div>
+                <div class="terminal-telemetry" aria-hidden="true"><span><small>LATENCY</small><b>08MS</b></span><span><small>ACCESS</small><b>ROOT</b></span></div>
+            </div>
+            <div class="terminal-boot-meter" aria-hidden="true"><span id="terminalBootProgress"></span></div>
+            <div class="terminal-screen-wrap">
+                <canvas id="terminalMatrix" aria-hidden="true"></canvas>
+                <div class="terminal-screen" id="terminalOutput" role="log" aria-live="polite"></div>
+                <span class="terminal-crosshair terminal-crosshair-a" aria-hidden="true"></span><span class="terminal-crosshair terminal-crosshair-b" aria-hidden="true"></span>
+            </div>
+            <div class="terminal-quick" id="terminalQuickCommands" aria-label="Quick terminal commands" data-i18n-aria="terminal.quick.aria">
+                <span data-i18n="terminal.quick">Quick commands</span>
+                <button type="button" data-terminal-command="about">about</button>
+                <button type="button" data-terminal-command="projects">projects</button>
+                <button type="button" data-terminal-command="skills">skills</button>
+                <button type="button" data-terminal-command="kick">kick</button>
+                <button type="button" data-terminal-command="contact">contact</button>
+            </div>
+            <label class="terminal-input-row"><span class="terminal-prompt">mohamed@portfolio:~$</span><input id="terminalInput" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command" data-i18n-aria="terminal.input" placeholder="type a command…" data-i18n-placeholder="terminal.placeholder"><kbd>ENTER</kbd></label>
+        </div>
+    </div>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" data-i18n-aria="a11y.backtop">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"></path></svg>
+    </button>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project preview" aria-hidden="true">
+        <button class="lightbox-close" type="button" aria-label="Close" data-i18n-aria="a11y.close">×</button>
+        <img class="lightbox-img" id="lightboxImg" alt="Project preview" hidden="">
+    </div>
+
+    <div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-labelledby="galleryTitle" aria-hidden="true">
+        <div class="gallery-backdrop" data-gallery-close=""></div>
+        <button class="gallery-close" data-gallery-close="" type="button" aria-label="Close gallery" data-i18n-aria="a11y.closegallery">×</button>
+        <div class="gallery-header">
+            <div class="gallery-title" id="galleryTitle">Project gallery</div>
+            <div class="gallery-counter"><span id="galleryCurrent">1</span> <span class="gallery-sep">/</span> <span id="galleryTotal">14</span></div>
+        </div>
+        <button class="gallery-nav gallery-prev" id="galleryPrev" type="button" aria-label="Previous" data-i18n-aria="a11y.prev">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <button class="gallery-nav gallery-next" id="galleryNext" type="button" aria-label="Next" data-i18n-aria="a11y.next">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+        <div class="gallery-stage">
+            <img id="galleryImg" alt="Discord bot screenshot" hidden="">
+        </div>
+        <div class="gallery-caption" id="galleryCaption">LSPD Active Duty Dashboard</div>
+        <div class="gallery-thumbs" id="galleryThumbs"></div>
+    </div>
+
+
+
+    <script src="startup.js?v=1" defer></script>
+    <script src="aurora.js?v=1" fetchpriority="low" defer></script>
+    <script src="i18n.js?v=1" fetchpriority="low" defer></script>
+    <script src="script.js?v=1" fetchpriority="low" defer></script>
+    <script src="project-lab.js?v=1" fetchpriority="low" defer></script>
+    <script type="module" src="hero/hero-cinematic.js?v=1"></script>
+</body>
+</html>
