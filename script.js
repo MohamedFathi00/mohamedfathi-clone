@@ -200,34 +200,8 @@ function a11yRestorer() {
         document.dispatchEvent(new CustomEvent('mavis:kick-status', { detail: { live } }));
     }
 
-    let lastSuccess = 0;
-    let intervalId = null;
-    async function poll() {
-        try {
-            const r = await fetch('/api/live', { cache: 'no-store' });
-            if (r.ok) {
-                const d = await r.json();
-                if (typeof d.isLive === 'boolean') {
-                    setState(d.isLive);
-                    lastSuccess = Date.now();
-                } else if (!hasKnownState) {
-                    setState(null);
-                }
-            }
-        } catch (e) { /* keep previous state */ }
-    }
-    function startPoll() { if (!intervalId) intervalId = setInterval(poll, 60000); }
-    function stopPoll() { if (intervalId) { clearInterval(intervalId); intervalId = null; } }
-    function onVisibilityChange() {
-        if (document.visibilityState === 'visible') {
-            if (Date.now() - lastSuccess >= 60000) poll();
-            startPoll();
-        } else { stopPoll(); }
-    }
-
-    poll();
-    if (document.visibilityState === 'visible') startPoll();
-    document.addEventListener('visibilitychange', onVisibilityChange);
+    // Static build: this host has no status endpoint, so set the neutral state once.
+    setState(null);
     document.addEventListener('mavis:language', () => updateAccessibleLabel(currentState));
 })();
 
