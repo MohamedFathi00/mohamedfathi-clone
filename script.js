@@ -1063,10 +1063,13 @@ function a11yRestorer() {
     media.addEventListener('pointercancel', () => { pointerStartX = null; }, { passive: true });
 
     cards.forEach((card) => {
-        const hint = document.createElement('span');
-        hint.className = 'website-detail-hint';
+        let hint = card.querySelector('.website-detail-hint');
+        if (!hint) {
+            hint = document.createElement('span');
+            hint.className = 'website-detail-hint';
+            card.append(hint);
+        }
         hint.textContent = hintText();
-        card.append(hint);
         card.tabIndex = 0;
         card.setAttribute('aria-haspopup', 'dialog');
         card.setAttribute('aria-label', `${hintText()}: ${cardTitle(card)}`);

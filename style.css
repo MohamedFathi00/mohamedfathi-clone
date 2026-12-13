@@ -9036,3 +9036,83 @@ html[data-fx=low] .about-role::after {
   #motion .cinema-inner { padding: 74px 0 26px; }
 }
 .partner-placeholder { font-size: 64px; font-weight: 800; color: var(--accent); letter-spacing: 2px; }
+
+/* ===== Mobile/tablet fixes: no desktop cinema runway below 900px ===== */
+section[id] { scroll-margin-top: 96px; }
+@media (max-width: 900px) {
+    .websites-cinema-stage,
+    .cinema-section,
+    [class*="cinema-stage"] { height: auto !important; }
+}
+@media (max-width: 767px) {
+    section[id] { scroll-margin-top: 84px; }
+}
+
+/* ===== Mobile/tablet polish: card overlays, hints, motion sizing ===== */
+@media (max-width: 900px) {
+    /* Website card: compact bottom overlay instead of a full-height scrim */
+    .website-overlay {
+        padding: 12px 14px;
+        gap: 8px;
+        justify-content: flex-end;
+        background: linear-gradient(180deg,
+            rgba(10, 10, 15, 0) 38%,
+            rgba(10, 10, 15, .55) 62%,
+            rgba(10, 10, 15, .94) 100%);
+    }
+    .website-overlay .overlay-title { font-size: 15px; line-height: 1.25; }
+    .website-overlay .btn,
+    .project-overlay .btn {
+        min-height: 40px;
+        padding: 8px 16px;
+        font-size: 13px;
+        width: auto;
+    }
+    /* "CLICK FOR DETAILS" becomes a caption under the card instead of
+       a chip floating over the CTA */
+    .website-detail-hint {
+        position: static;
+        inset: auto;
+        display: flex;
+        justify-content: center;
+        width: fit-content;
+        margin: 8px auto 10px;
+        min-height: 26px;
+        font-size: 10px;
+    }
+    html.is-rtl .website-detail-hint { inset-inline: auto; }
+
+    /* Project card: the title already sits under the thumbnail */
+    .project-overlay { padding: 12px 14px; justify-content: flex-end; }
+    .project-overlay .overlay-title { display: none; }
+
+    /* Motion cards: keep the caption above the fold */
+    .cinema-row > .motion-card {
+        width: 66vw !important;
+        max-width: 280px !important;
+        flex: 0 0 66vw !important;
+    }
+    .motion-thumb { height: min(44vh, 380px) !important; width: auto !important; }
+}
+
+@media (max-width: 900px) {
+    /* keep the view switch aligned with the section copy */
+    #websites .cinema-intro { align-items: flex-start; }
+    #websites .work-view-switch { justify-self: start; align-self: flex-start; margin-inline: 0; }
+}
+
+/* ===== Mobile footer: let the nav wrap and keep the floating button clear ===== */
+@media (max-width: 767px) {
+    .footer-nav { width: 100%; max-width: 100%; justify-content: center; gap: 12px 18px; }
+    .footer-nav a { font-size: 12.5px; }
+    .footer-bottom { padding-inline: 4px; }
+    .footer-bottom p { font-size: 12px; line-height: 1.6; }
+    .back-to-top { bottom: calc(86px + env(safe-area-inset-bottom)); right: 14px; width: 44px; height: 44px; }
+}
+
+@media (max-width: 767px) {
+    /* The mobile dock already has Home -> hero, so the floating arrow is redundant
+       and it sat on top of the copyright line. */
+    .back-to-top { display: none !important; }
+    .footer-bottom p { max-width: 100%; }
+}
