@@ -9116,3 +9116,13 @@ section[id] { scroll-margin-top: 96px; }
     .back-to-top { display: none !important; }
     .footer-bottom p { max-width: 100%; }
 }
+
+/* --- Repair: featured WhatsApp card pill overlapped the arrow button at every width --- */
+.social-card.social-card-featured .social-card-arrow { display: none; }
+@media (max-width: 900px) {
+  .social-card.social-card-featured .social-live-pill {
+    top: 50%;
+    transform: translateY(-50%);
+    right: 16px;
+  }
+}
